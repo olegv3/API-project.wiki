@@ -7,3 +7,5 @@
 [Database Schema](https://github.com/olegv3/API-project/wiki/Database-Schema)
 
 [Features List](https://github.com/olegv3/API-project/wiki/Features-List)
+
+[Redux Store Shape](https://github.com/olegv3/API-project/wiki/Redux-Store-Shape)
