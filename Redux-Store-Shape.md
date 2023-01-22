@@ -1,3 +1,4 @@
+```store = {
 session: {},
   spots: {
     // There are two slices of state within spots. This is to handle two different routes for getting a spot.
